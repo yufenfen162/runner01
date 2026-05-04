@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5C5E74E62FA89C6000C07870 /* spec.md in Resources */ = {isa = PBXBuildFile; fileRef = 5C5E74E52FA89C6000C07870 /* spec.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5C5E74D72FA8904C00C07870 /* runner01.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = runner01.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C5E74E52FA89C6000C07870 /* spec.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = spec.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +39,7 @@
 			children = (
 				5C5E74D92FA8904C00C07870 /* runner01 */,
 				5C5E74D82FA8904C00C07870 /* Products */,
+				5C5E74E52FA89C6000C07870 /* spec.md */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5C5E74E62FA89C6000C07870 /* spec.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
